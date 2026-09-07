@@ -1,0 +1,6 @@
+{
+  "name": "Music Revenue Projection Calculator",
+  "description": "A calculator to project potential revenue from music streams across various platforms like Spotify, Apple Music, and more. Input your stream count and see earnings based on per-stream payout rates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
